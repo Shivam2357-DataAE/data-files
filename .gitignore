@@ -1,0 +1,24 @@
+
+# Data files
+data/
+*.csv
+*.parquet
+
+# Delta Lake
+_delta_log/
+_staged_commits/
+
+# Logs
+logs/
+*.log
+
+# Python generated files
+__pycache__/
+*.Pyc
+*.pyo
+
+# Notebook temporary files
+.ipynb_checkpoints/
+
+# Credentials
+.env
