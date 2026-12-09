@@ -22,3 +22,14 @@ __pycache__/
 
 # Credentials
 .env
+
+/bronze/
+/gold/
+/quarantine/
+/silver/
+/wrongbronze/
+pipeline/ingestion.py3
+pipeline/ingestion.py3compat
+pipeline/silver.py3
+pipeline/silver.py3compat
+pipeline/pipeline_logger
