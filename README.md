@@ -62,12 +62,13 @@ flowchart TD
 
 &nbsp;
 
-## Power BI Dashboard Screenshots
+              ## Power BI Dashboard Screenshots
 
-### Page 1: Retail Sales Dashboard
+              ### Retail Sales Dashboard
 
-\!\[Retail Sales Dashboard\] (Screenshot 2026-12-11 093509.png)
+              ![Retail Sales Dashboard](<Screenshot 2026-12-11 093509.png>)
 
-### Power BI Report
+              ### Power BI Report
 
-\[Download Power BI Dashboard\] (shivam.pbix)
+              [Download Power BI Dashboard](<shivam.pbix>)
+              
