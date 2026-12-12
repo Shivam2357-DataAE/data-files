@@ -72,3 +72,37 @@ flowchart TD
 
               [Download Power BI Dashboard](<shivam.pbix>)
               
+
+## Power BI Dashboard Screenshots
+
+### Page 1: Retail Sales Dashboard
+
+
+![Retail Sales Dashboard](https://github.com/Shivam2357-DataAE/online-retail-data-engineering/blob/main/Screenshot%202026-12-11%20093509.png)
+
+
+
+### Power BI Report
+
+
+[Download Power BI Dashboard]
+(shivam.pbix)
+
+
+
+## Power BI Dashboard Screenshots
+
+### Page 1: Retail Sales Dashboard
+
+
+![Retail Sales Dashboard]
+(https://github.com/Shivam2357-DataAE/online-retail-data-engineering/blob/main/Screenshot%202026-12-11%20093509.png)
+
+
+
+### Power BI Report
+
+
+[Download Power BI Dashboard]
+(shivam.pbix)
+
